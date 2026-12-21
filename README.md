@@ -102,4 +102,6 @@ React, Vite, Node.js, Express, PostgreSQL and Docker. An SMS API is planned for 
 
 Albin Karlsson, [albinkarlsson.dev](https://albinkarlsson.dev)
 
+Source available for viewing. All rights reserved
+
 The demo restaurants are fictional.
