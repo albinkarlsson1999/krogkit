@@ -73,9 +73,9 @@ More steps will be added as the server and client are built.
 
 ## Roadmap
 
-- [ ] PostgreSQL running in Docker
-- [ ] Schema for restaurants, categories, items and prices
-- [ ] Demo data for a fictional pizzeria
+- [x] PostgreSQL running in Docker
+- [x] Schema for restaurants, categories, items and prices
+- [x] Demo data for a fictional pizzeria
 - [ ] API endpoint: `GET /api/sites/:slug/menu`
 - [ ] Menu rendered in React
 - [ ] Casual layout: opening hours, call button, menu, location
