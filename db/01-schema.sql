@@ -60,3 +60,8 @@ CREATE TABLE item_ingredients (
     sort_order INTEGER NOT NULL DEFAULT 0,
     PRIMARY KEY (item_id, ingredient_id)
 );
+
+CREATE INDEX idx_categories_restaurant_id ON categories(restaurant_id);
+CREATE INDEX idx_items_category_id ON items(category_id);
+CREATE INDEX idx_prices_item_id ON prices(item_id);
+CREATE INDEX idx_item_ingredients_ingredient_id ON item_ingredients(ingredient_id);
