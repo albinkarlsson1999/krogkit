@@ -1,5 +1,6 @@
-import { useState, useEffect } from "react";
+import { useEffect, useState } from "react";
 import { fetchMenu } from "./api.js";
+import Menu from "./components/Menu.jsx";
 
 export default function App() {
   const [menu, setMenu] = useState(null);
@@ -9,10 +10,10 @@ export default function App() {
     fetchMenu("pizzeria")
         .then(setMenu)
         .catch(err => setError(err.message));
-  }, [])
+  }, []);
 
-  if (error) return <p>{error.message}</p>;
-  if (!menu) return <p>Loading...</p>;
+  if (error) return <p>{error}</p>;
+  if (!menu) return <p>Loading…</p>;
 
-  return <pre>{JSON.stringify(menu, null, 2)}</pre>
+  return <Menu menu={menu} />;
 }
