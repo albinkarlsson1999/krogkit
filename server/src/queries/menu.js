@@ -5,6 +5,7 @@ export async function getMenuRows(slug) {
         `
     SELECT c.name AS category,
            i.name AS item,
+           i.id AS id,
            p.label,
            p.amount,
            (SELECT string_agg(ing.name, ', ' ORDER BY ii.sort_order)
